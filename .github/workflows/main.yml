@@ -1,0 +1,15 @@
+name: CI-Lab-Check
+on: [push] # This triggers the workflow every time you push code
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Run Lab Test Script
+        run: |
+          echo "Hello, Khadim! Your GitHub Action is running."
+          echo "Current Path: $(pwd)"
+          echo "The CI/CD pipeline has successfully started for -k8s-cicd-lab-."
